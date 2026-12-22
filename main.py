@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Write the Christmas tree's one-line complaint to entry.txt."""
+"""Write the Christmas tree's one-line complaint to entry.txt.
+
+Deterministic and standard-library only; the entry text is fixed.
+"""
 
 import os
 from pathlib import Path
